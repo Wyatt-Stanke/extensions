@@ -19,7 +19,7 @@
 		"chrome-types": "0.1.472",
 		"chrome-webstore-upload-cli": "4.0.2",
 		"esbuild": "0.28.2",
-		"lucide": "1.96.0",
+		"lucide": "1.97.0",
 		"sharp": "0.35.6",
 		"typescript": "7.1.2"
 	}
